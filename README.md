@@ -1,6 +1,6 @@
 # homunculus-voice
 
-[Homunculus](https://github.com/Oik-dev) が音声を作るのに使うファイル（Irodori-TTS のモデル）の写しです。
+[Homunculus](https://github.com/Officina-Cogitans) が音声を作るのに使うファイル（Irodori-TTS のモデル）の写しです。
 A mirror of the Irodori-TTS model file that Homunculus uses to make voices.
 
 - 作者 / Author: [Aratako/Irodori-TTS](https://github.com/Aratako/Irodori-TTS)（MIT License）
